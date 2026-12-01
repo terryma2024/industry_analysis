@@ -2,7 +2,7 @@
 title: Knowledge Index
 type: index
 date_created: 2026-05-29
-last_updated: 2026-11-12
+last_updated: 2026-12-01
 tags:
   - wiki
   - index
@@ -510,6 +510,8 @@ tags:
 - [[robotics-embodied-ai/00-index|机器人与具身智能]] — 机器人与具身智能行业研究入口。
 
 ## News
+
+- [[news/2026-11-23-gaonenliang-vol-244-ai-bubble|《高能量》Vol.244：AI 泡沫、美元流动性与算力杠杆]] — 以全期 Seed 转写梳理李翔、李丰反复讨论的真实需求、金融杠杆和历史类比。
 
 - [[news/2026-11-12-corl-atlas-feifei-li-lisa-su|CoRL 李飞飞 × 苏姿丰：Atlas、算力与机器人]] — 八个要点、系统协同与研究者成长；保留演示、物理仿真和商业验证边界。
 

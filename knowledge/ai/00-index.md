@@ -2,7 +2,7 @@
 title: AI相关 - 研究入口
 type: industry
 date_created: 2026-05-29
-last_updated: 2026-11-09
+last_updated: 2026-12-01
 status: draft
 tags:
   - industry/ai
@@ -60,6 +60,7 @@ sources:
 
 ## 关联连接
 
+- [[news/2026-11-23-gaonenliang-vol-244-ai-bubble|《高能量》AI 算力投资、金融杠杆与美元流动性]]
 - [[news/2026-11-09-ai-at-the-scale-of-human-civilization|AI 文明级联与现实校准视频萃取]]
 
 - [[index|Knowledge Index]]
