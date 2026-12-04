@@ -2,11 +2,12 @@
 title: Gripper 夹爪
 type: entity
 date_created: 2026-06-02
-last_updated: 2026-06-02
+last_updated: 2026-12-04
 aliases:
   - Gripper
   - 夹爪
 sources:
+  - raw/robotics-embodied-ai/documents/SRC-robotics-811-source.md
   - knowledge/robotics-embodied-ai/08-umi-gripper-research-and-business-plan.md
 tags:
   - entity/hardware
@@ -41,8 +42,17 @@ UMI 用手持夹爪，是为了让人类示教时的动作空间更像机器人�
 - 不要把“能记录”误认为“可训练”；只有经过标定、同步、质检并能被训练代码读取的数据，才有稳定商业价值。
 - 如果用于 ToB 交付，应明确记录字段定义、单位、采样率、质量等级和失败口径。
 
+## 在机器人仿真中的用法
+
+仿真中需要描述指面碰撞形状、开合关节和驱动特性。夹持稳定性还受到法向力、摩擦及被抓物形变影响。 [SRC-robotics-811](../../raw/robotics-embodied-ai/documents/SRC-robotics-811-source.md) 第 65–81、147、190 行。
+
 ## 关联连接
 
+- [[robotics-embodied-ai/robot-simulation-glossary|机器人仿真术语索引]]
+- [[_entities/collider|碰撞体]]
+- [[_entities/contact-force|接触力]]
+- [[_entities/friction|摩擦]]
+- [[_entities/joint-constraints|关节与约束]]
 - [[ParallelGripper]]
 - [[SoftFinger]]
 - [[GripperWidth]]

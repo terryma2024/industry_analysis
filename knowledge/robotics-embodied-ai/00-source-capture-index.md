@@ -17,6 +17,7 @@ aliases:
 ## 2026-12-04 仿真与机器人模型后训练
 
 - [[_sources/wechat-robot-simulation-revival|微信正文、Cléo 项目页、Real2Worlds2Real v1 与 Vedder 原文]]（SRC-robotics-811–814）。微信发布日期按原页时间字段核对。Vedder 文章去除嵌入推文后完成正文提取。
+- [[robotics-embodied-ai/robot-simulation-glossary|术语 Entity 与原文定位]]补充 SRC-robotics-815–836 的一手资料，包括碰撞几何文档、数值方法论文、引擎文档与项目资料。XPBD 论文经作者原链接另行取得，来源自动抽取和补采方式可查归档清单。
 
 ## 2026-12-02 Muninn 去噪缓存
 

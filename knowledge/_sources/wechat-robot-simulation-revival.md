@@ -29,6 +29,7 @@ status: active
 
 ## 关联连接
 
+- [[robotics-embodied-ai/robot-simulation-glossary|机器人仿真术语索引]]，可从术语页查看原文行号和补充的论文或官方文档。
 - [[news/2026-12-03-robot-simulation-revival|机器人仿真新闻速记]]
 - [[robotics-embodied-ai/00-source-capture-index|具身智能来源抽取索引]]
 - [[_concepts/robot-contact-model-solver-and-sim2real-gap|接触模型、求解器与 Sim2Real 差距]]

@@ -2,11 +2,12 @@
 title: Latency 延迟
 type: entity
 date_created: 2026-06-02
-last_updated: 2026-06-02
+last_updated: 2026-12-04
 aliases:
   - Latency
   - 延迟
 sources:
+  - raw/robotics-embodied-ai/documents/SRC-robotics-811-source.md
   - knowledge/robotics-embodied-ai/08-umi-gripper-research-and-business-plan.md
 tags:
   - entity/metric
@@ -41,8 +42,17 @@ UMI 强调推理时延迟匹配，是因为动态任务中几十毫秒到几百�
 - 不要把“能记录”误认为“可训练”；只有经过标定、同步、质检并能被训练代码读取的数据，才有稳定商业价值。
 - 如果用于 ToB 交付，应明确记录字段定义、单位、采样率、质量等级和失败口径。
 
+## 在机器人仿真中的用法
+
+区分实际控制链路的观测到执行延迟，以及仿真采集链路的单步耗时。前者改变真实闭环行为，后者影响训练效率。 [SRC-robotics-811](../../raw/robotics-embodied-ai/documents/SRC-robotics-811-source.md) 第 293–299、332 行。
+
 ## 关联连接
 
+- [[robotics-embodied-ai/robot-simulation-glossary|机器人仿真术语索引]]
+- [[_entities/controller|控制器与底层运动控制]]
+- [[_entities/policy-inference|策略推理]]
+- [[_entities/simulation-throughput|仿真吞吐量与帧率]]
+- [[_entities/Rollout|Rollout 策略交互试跑]]
 - [[PolicyModel]]
 - [[Action]]
 - [[Rollout]]

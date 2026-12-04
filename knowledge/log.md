@@ -1249,3 +1249,8 @@ tags:
   - **变更**：归档微信正文、Cléo 项目页、Real2Worlds2Real v1 和 Vedder 文章（SRC-robotics-811–814），新增 [[news/2026-12-03-robot-simulation-revival|新闻速记]]与 [[_sources/wechat-robot-simulation-revival|来源卡]]。更新全局、新闻、具身智能、技术和来源入口。
   - **核查**：原页发布于北京时间 2026-12-03 19:56。Cléo 的真机演示和柔体局限、Real2Worlds2Real 的真机示范及对照设置均有作者资料可追溯。Vedder 的后训练方案属于研究主张。
   - **限制**：微信配图保留外链，文章引用的其他性能数字未逐项核查，公开实验未独立复现。
+
+- **compile | 具身纪元仿真文章的技术术语 Entity**
+  - **变更**：新增 200 个 Entity，给 11 个已有 Entity 补充仿真语境。建立 [[robotics-embodied-ai/robot-simulation-glossary|211 项术语索引]]，接入全局、行业、文章和实体入口。
+  - **证据**：逐节检查正文、图注和可辨识图中文字。条目标注原文行号，名称归并为可检索别名。补充归档 SRC-robotics-815–836。
+  - **待核对**：五个案例条目保留待核对状态，缺口包括同名工具的确切归属、特定实验的报告与配置，以及采访所述系统的技术边界。

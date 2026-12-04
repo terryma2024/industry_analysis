@@ -38,6 +38,7 @@ P02说明接触模型松弛与有限迭代是不同误差源；P12/P13说明程�
 
 ## 关联连接
 
+- [[robotics-embodied-ai/robot-simulation-glossary|仿真术语 Entity 索引]]
 - [[robotics-embodied-ai/research-notes/robot-physics-engines-sim2real-2026-10-26|完整技术调研]]
 - [[_sources/robot-physics-engines-sim2real-source-set-2026-10-26|论文和官方资料]]
 - [[robotics-embodied-ai/research-notes/3d-simulation-asset-production-pipelines-comparison-2026-08-06|外观与物理资产分离]]

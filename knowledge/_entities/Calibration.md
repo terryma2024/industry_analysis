@@ -2,11 +2,12 @@
 title: Calibration 标定
 type: entity
 date_created: 2026-06-02
-last_updated: 2026-06-02
+last_updated: 2026-12-04
 aliases:
   - Calibration
   - 标定
 sources:
+  - raw/robotics-embodied-ai/documents/SRC-robotics-811-source.md
   - knowledge/robotics-embodied-ai/08-umi-gripper-research-and-business-plan.md
 tags:
   - entity/process
@@ -41,8 +42,16 @@ status: active
 - 不要把“能记录”误认为“可训练”；只有经过标定、同步、质检并能被训练代码读取的数据，才有稳定商业价值。
 - 如果用于 ToB 交付，应明确记录字段定义、单位、采样率、质量等级和失败口径。
 
+## 在机器人仿真中的用法
+
+用独立测量对齐仿真与真机的几何、相机、传感器或动力学参数。标定材料和执行器时，可以改变施力条件后再验证响应。 [SRC-robotics-811](../../raw/robotics-embodied-ai/documents/SRC-robotics-811-source.md) 第 93、118–125、332 行。
+
 ## 关联连接
 
+- [[robotics-embodied-ai/robot-simulation-glossary|机器人仿真术语索引]]
+- [[_entities/system-identification|系统辨识（System ID）]]
+- [[_entities/physical-real-to-sim|Physical Real2Sim｜物理重建]]
+- [[_entities/sensor-simulation|传感器仿真]]
 - [[CoordinateFrame]]
 - [[TimeSynchronization]]
 - [[FisheyeCamera]]

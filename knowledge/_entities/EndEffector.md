@@ -2,12 +2,13 @@
 title: End-Effector 末端执行器
 type: entity
 date_created: 2026-06-02
-last_updated: 2026-06-02
+last_updated: 2026-12-04
 aliases:
   - End-Effector
   - EE
   - 末端执行器
 sources:
+  - raw/robotics-embodied-ai/documents/SRC-robotics-811-source.md
   - knowledge/robotics-embodied-ai/08-umi-gripper-research-and-business-plan.md
 tags:
   - entity/hardware
@@ -42,8 +43,17 @@ End-effector 是机器人手臂末端真正和环境交互的部分，比如夹�
 - 不要把“能记录”误认为“可训练”；只有经过标定、同步、质检并能被训练代码读取的数据，才有稳定商业价值。
 - 如果用于 ToB 交付，应明确记录字段定义、单位、采样率、质量等级和失败口径。
 
+## 在机器人仿真中的用法
+
+仿真机器人末端常配夹爪等工具。文中的交互模型可接收末端轨迹及夹爪开合来预测场景变化。 [SRC-robotics-811](../../raw/robotics-embodied-ai/documents/SRC-robotics-811-source.md) 第 190、230 行。
+
 ## 关联连接
 
+- [[robotics-embodied-ai/robot-simulation-glossary|机器人仿真术语索引]]
+- [[_entities/Gripper|Gripper 夹爪]]
+- [[_entities/Action|Action 动作]]
+- [[_entities/Trajectory|Trajectory 轨迹]]
+- [[_entities/learned-dynamics|学习式动力学]]
 - [[Gripper]]
 - [[ToolCenterPoint]]
 - [[Action]]

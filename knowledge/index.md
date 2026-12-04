@@ -255,6 +255,8 @@ tags:
 
 ## Entities
 
+- [[robotics-embodied-ai/robot-simulation-glossary|机器人仿真术语索引]] — 211 个 Entity，覆盖场景与物性、碰撞求解、仿真评测与训练，以及文中项目和工具。每个条目可回查原文位置。
+
 - [[_entities/Microduck|Microduck]] — Pollen Robotics / Hugging Face 的 25 cm 强化学习双足机器人；截至 2026-09-02 为 399 美元预售，官方只开源软件，真实交付、可靠性与中国到岸成本待验证。
 
 - [[_entities/DexCap|DexCap]] — RSS 2024 便携式灵巧手动作采集系统与 DexIL 学习链路；强项是自然人类动作吞吐，商业化仍受力觉、跨本体、原 BOM 生命周期和真机增益验证约束。

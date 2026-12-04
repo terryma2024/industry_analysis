@@ -2,11 +2,12 @@
 title: Coordinate Frame 坐标系
 type: entity
 date_created: 2026-06-02
-last_updated: 2026-06-02
+last_updated: 2026-12-04
 aliases:
   - Coordinate Frame
   - 坐标系
 sources:
+  - raw/robotics-embodied-ai/documents/SRC-robotics-811-source.md
   - knowledge/robotics-embodied-ai/08-umi-gripper-research-and-business-plan.md
 tags:
   - entity/robotics-frame
@@ -41,8 +42,16 @@ UMI 的难点之一就是把相机看到的运动、手持夹爪运动和机器�
 - 不要把“能记录”误认为“可训练”；只有经过标定、同步、质检并能被训练代码读取的数据，才有稳定商业价值。
 - 如果用于 ToB 交付，应明确记录字段定义、单位、采样率、质量等级和失败口径。
 
+## 在机器人仿真中的用法
+
+仿真场景需要统一世界、相机、机器人基座和资产局部坐标。图中的空间坐标线供定位与对齐真实布局。 [SRC-robotics-811](../../raw/robotics-embodied-ai/documents/SRC-robotics-811-source.md) 第 122 行。
+
 ## 关联连接
 
+- [[robotics-embodied-ai/robot-simulation-glossary|机器人仿真术语索引]]
+- [[_entities/Calibration|Calibration 标定]]
+- [[_entities/visual-real-to-sim|Visual Real2Sim｜视觉重建]]
+- [[_entities/geometric-reconstruction|几何重建]]
 - [[Calibration]]
 - [[Pose]]
 - [[ToolCenterPoint]]

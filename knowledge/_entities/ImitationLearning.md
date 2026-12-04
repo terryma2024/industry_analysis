@@ -2,11 +2,12 @@
 title: Imitation Learning 模仿学习
 type: entity
 date_created: 2026-06-02
-last_updated: 2026-06-02
+last_updated: 2026-12-04
 aliases:
   - Imitation Learning
   - 模仿学习
 sources:
+  - raw/robotics-embodied-ai/documents/SRC-robotics-811-source.md
   - knowledge/robotics-embodied-ai/08-umi-gripper-research-and-business-plan.md
 tags:
   - entity/method
@@ -41,8 +42,16 @@ UMI 采集的数据主要用于模仿学习：人做任务，模型学人如何�
 - 不要把“能记录”误认为“可训练”；只有经过标定、同步、质检并能被训练代码读取的数据，才有稳定商业价值。
 - 如果用于 ToB 交付，应明确记录字段定义、单位、采样率、质量等级和失败口径。
 
+## 在机器人仿真中的用法
+
+可以从真实遥操作、程序或仿真专家示范学习。原文讨论用大规模模仿学习初始化策略，再用仿真交互进行 RL 后训练。 [SRC-robotics-811](../../raw/robotics-embodied-ai/documents/SRC-robotics-811-source.md) 第 44、322、346 行。
+
 ## 关联连接
 
+- [[robotics-embodied-ai/robot-simulation-glossary|机器人仿真术语索引]]
+- [[_entities/robot-demonstration|机器人示范]]
+- [[_entities/behavior-cloning|行为克隆（BC）]]
+- [[_entities/rl-post-training|仿真强化学习后训练]]
 - [[PolicyModel]]
 - [[DiffusionPolicy]]
 - [[ActionChunkingTransformer]]

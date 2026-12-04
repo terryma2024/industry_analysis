@@ -2,11 +2,12 @@
 title: Policy 策略模型
 type: entity
 date_created: 2026-06-02
-last_updated: 2026-06-02
+last_updated: 2026-12-04
 aliases:
   - Policy
   - 策略模型
 sources:
+  - raw/robotics-embodied-ai/documents/SRC-robotics-811-source.md
   - knowledge/robotics-embodied-ai/08-umi-gripper-research-and-business-plan.md
 tags:
   - entity/model
@@ -41,8 +42,17 @@ Diffusion Policy 和 ACT 都是 policy 的具体训练方法。
 - 不要把“能记录”误认为“可训练”；只有经过标定、同步、质检并能被训练代码读取的数据，才有稳定商业价值。
 - 如果用于 ToB 交付，应明确记录字段定义、单位、采样率、质量等级和失败口径。
 
+## 在机器人仿真中的用法
+
+策略根据观测产生动作或动作分布。仿真开发可以使用计算较重的工具，部署策略需要满足真机实时控制要求。 [SRC-robotics-811](../../raw/robotics-embodied-ai/documents/SRC-robotics-811-source.md) 第 34、204、244、283、293 行。
+
 ## 关联连接
 
+- [[robotics-embodied-ai/robot-simulation-glossary|机器人仿真术语索引]]
+- [[_entities/controller|控制器与底层运动控制]]
+- [[_entities/reinforcement-learning|强化学习（RL）]]
+- [[_entities/robot-development-agent|Robot-Dev Agent｜机器人开发智能体]]
+- [[_entities/policy-inference|策略推理]]
 - [[Observation]]
 - [[Action]]
 - [[ImitationLearning]]

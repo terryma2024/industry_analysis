@@ -1,12 +1,13 @@
 ---
-title: Rollout 真机执行评测
+title: Rollout 策略交互试跑
 type: entity
 date_created: 2026-06-02
-last_updated: 2026-06-02
+last_updated: 2026-12-04
 aliases:
   - Rollout
   - 真机执行评测
 sources:
+  - raw/robotics-embodied-ai/documents/SRC-robotics-811-source.md
   - knowledge/robotics-embodied-ai/08-umi-gripper-research-and-business-plan.md
 tags:
   - entity/evaluation
@@ -15,13 +16,13 @@ tags:
 status: active
 ---
 
-# Rollout 真机执行评测
+# Rollout 策略交互试跑
 
 ## 初学者解释
 
-Rollout 指让机器人或策略模型实际执行一段任务，并记录结果。
+Rollout 指让一个策略在仿真或真实环境中执行一段任务，并记录交互结果。
 
-训练后的模型需要 rollout 来评估是否真的能完成任务。
+在 UMI 项目里，通常用真机 rollout 检验训练后的策略能否完成任务。
 
 容易误解：训练 loss 低不等于机器人成功率高，rollout 才是关键检验。
 
@@ -41,8 +42,17 @@ Rollout 指让机器人或策略模型实际执行一段任务，并记录结果
 - 不要把“能记录”误认为“可训练”；只有经过标定、同步、质检并能被训练代码读取的数据，才有稳定商业价值。
 - 如果用于 ToB 交付，应明确记录字段定义、单位、采样率、质量等级和失败口径。
 
+## 在机器人仿真中的用法
+
+在仿真或真机中运行策略，从初始条件推进若干步并记录交互轨迹。它可以用于采集、评测和训练。原文的 rollout latency 指特定采集系统的平均单步耗时。 [SRC-robotics-811](../../raw/robotics-embodied-ai/documents/SRC-robotics-811-source.md) 第 206、293–299 行。
+
 ## 关联连接
 
+- [[robotics-embodied-ai/robot-simulation-glossary|机器人仿真术语索引]]
+- [[_entities/Trajectory|Trajectory 轨迹]]
+- [[_entities/rollout-collector|Rollout Collector｜交互经验采集器]]
+- [[_entities/simulation-evaluation|仿真评估]]
+- [[_entities/Latency|Latency 延迟]]
 - [[Baseline]]
 - [[PolicyModel]]
 - [[QualityControl]]

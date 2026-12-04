@@ -852,3 +852,25 @@ SRC-robotics-811,深度｜被低估的仿真为什么“卷土重来”,wechat_a
 SRC-robotics-812,Cléo: From Robot-Use To Robot-Dev Agents,research_project,Zhang et al. / Cléo,待验证,https://cleo.blog/,S,作者项目页。核查仿真中开发策略与真机演示；绳纸形变和复杂任务的零样本限制。
 SRC-robotics-813,Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation,preprint,Gu et al. / arXiv,2026-11-23,https://arxiv.org/html/2611.31098v1,S,固定 v1。核查场景构建与物理标定及 §4.1 的真机对照条件。
 SRC-robotics-814,The End of Robot Learning and The Last Research Agenda,research_essay,Kyle Vedder,待验证,https://vedder.io/misc/end_of_robot_learning.html,C,作者原文。模仿学习预训练与传统物理仿真 RL 后训练为研究主张。
+SRC-robotics-815,NVIDIA PhysX Colliders and Collision Setup,product_documentation,NVIDIA,待验证,https://raw.githubusercontent.com/NVIDIA-Omniverse/PhysX/main/ovphysx/docs/simulation_setup/collision.md,S,NVIDIA 官方 PhysX 文档。对应原文引用的 Omni Physics 碰撞几何主题。
+SRC-robotics-816,BFEMP Interpenetration-Free MPM-FEM Coupling with Barrier Contact,preprint,Li et al. / arXiv,2021,https://arxiv.org/abs/2108.03349,S,屏障接触和 MPM–FEM 整体耦合。
+SRC-robotics-817,Medial IPC Accelerated Incremental Potential Contact with Medial Elastics,research_project,Lan et al. / Adobe Research,2021,https://research.adobe.com/publication/medial-ipc-accelerated-incremental-potential-contact-with-medial-elastics/,S,中轴表示与 IPC 接触。
+SRC-robotics-818,A Sparse Distributed Gigascale Resolution Material Point Method,paper_record,Qiu et al. / ORNL,2023,https://impact.ornl.gov/en/publications/a-sparse-distributed-gigascale-resolution-material-point-method/,S,稀疏分布式 MPM 的论文记录与摘要。
+SRC-robotics-819,A Dynamic Duo of Finite Elements and Material Points,paper,Li et al. / ACM SIGGRAPH,2024,https://xuan-li.github.io/pdf/publications/li2024dynamicduo.pdf,S,作者提供的论文。记录 FEM/MPM 的多速率耦合。
+SRC-robotics-820,RoboGen Generative Simulation Official Project,research_project,Wang et al. / RoboGen,待验证,https://generativesimulation.github.io/,S,从任务生成到场景搭建和技能学习。
+SRC-robotics-821,PhysTwin Physics-Informed Reconstruction and Simulation of Deformable Objects from Videos,preprint,Jiang et al. / arXiv,2025,https://arxiv.org/abs/2503.17973,S,从视频重建和辨识可形变物体。
+SRC-robotics-822,RoboCraft Learning to See Simulate and Shape Elasto-Plastic Objects with Graph Networks,preprint,Shi et al. / arXiv,2022,https://arxiv.org/abs/2205.02909,S,粒子图表征和弹塑性动力学。
+SRC-robotics-823,RoboCook Long-Horizon Elasto-Plastic Object Manipulation with Diverse Tools,research_project,Shi et al. / RoboCook,2023,https://hshi74.github.io/robocook/,S,多工具长程弹塑性操作。
+SRC-robotics-824,SuperMimic Scaling Humanoid Whole-Body Control with One Differentiable World Model,preprint,Liao et al. / arXiv,2026,https://arxiv.org/abs/2610.28480,S,用仿真经验学习可微动力学并优化人形策略。
+SRC-robotics-825,Eden Robot Learning Framework,project_documentation,Embodied AI Nexus,待验证,https://embodied-ai-nexus.github.io/Eden/getting-started/concepts/,S,机器人学习任务配置与 Genesis 后端。
+SRC-robotics-826,Steel Solver Official Documentation,project_documentation,Skild AI / Steel,待验证,https://steel.skild.ai/,S,Newton 的关节刚体批量求解器。
+SRC-robotics-827,GS-Playground High-Throughput Photorealistic Simulator,research_project,Jia et al. / GS-Playground,2026,https://gsplayground.github.io/,S,批量 Gaussian Splatting 与物理同步。
+SRC-robotics-828,RLinf BEHAVIOR Rollout System Optimization,technical_report,RLinf,待验证,https://www.rlinf.org/en/blog/behavior-system-optimization/,S,按需观测、精简功能与流水线交叠。
+SRC-robotics-829,BEHAVIOR-1K A Human-Centered Embodied AI Benchmark with 1000 Everyday Activities and Realistic Simulation,preprint,Li et al. / arXiv,2024,https://arxiv.org/abs/2403.09227,S,家居活动基准与仿真任务。
+SRC-robotics-830,RoboFinals RL Environments,product_documentation,Lightwheel AI,待验证,https://lightwheel.ai/robofinals-rl-env,S,光轮的交互式强化学习任务环境。
+SRC-robotics-831,UniLab A Heterogeneous Architecture for Robot RL,research_project,Jia et al. / UniLab,2026,https://unilabsim.github.io/paper/,S,CPU 仿真与 GPU 策略训练的异构架构。
+SRC-robotics-832,GPT-6 Astra on Robot Arms,research_project,Menon et al. / RoboCurve,2026,https://openai.robocurve.org/gpt-6-astra/,S,模型在真机上的操作演示与评测范围。
+SRC-robotics-833,XPBD Position-Based Simulation of Compliant Constrained Dynamics,paper,Macklin et al. / ACM,2016,https://mmacklin.com/xpbd.pdf,S,原始论文。柔度、约束乘子和时间步。
+SRC-robotics-834,NVIDIA Isaac Gym GPU Physics Simulation for Robot Learning,preprint,Makoviychuk et al. / arXiv,2021-08-24,https://arxiv.org/abs/2108.10470,S,GPU 并行物理与训练数据通路。
+SRC-robotics-835,Openpi Comet Competition Solution for 2025 BEHAVIOR Challenge,preprint,The Openpi Comet authors / arXiv,2025,https://arxiv.org/abs/2512.10071,S,BEHAVIOR 挑战赛的 VLA 策略方案。
+SRC-robotics-836,Discrete Elastic Rods,research_project,Bergou et al. / Columbia University,2008,https://www.cs.columbia.edu/cg/rods/index.html,S,DER 离散弹性杆参考论文及项目页。

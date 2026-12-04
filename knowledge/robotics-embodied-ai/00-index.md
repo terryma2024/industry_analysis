@@ -17,6 +17,7 @@ sources:
 ## 2026-12-04 机器人仿真与模型后训练
 
 - [[news/2026-12-03-robot-simulation-revival|仿真评测、策略开发与 RL 后训练]]，附 [[_sources/wechat-robot-simulation-revival|微信原文与三项案例核查]]。
+- [[robotics-embodied-ai/robot-simulation-glossary|机器人仿真术语索引]]，从几何、物性和求解器到训练管线和工具项目。
 
 ## 2026-12-02 Muninn 扩散策略提速
 

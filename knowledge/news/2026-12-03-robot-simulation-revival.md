@@ -39,6 +39,7 @@ status: active
 
 ## 关联连接
 
+- [[robotics-embodied-ai/robot-simulation-glossary|机器人仿真术语索引]]
 - [[_sources/wechat-robot-simulation-revival|出处与案例核查]]
 - [[robotics-embodied-ai/02-technology-and-products|具身智能技术与产品]]
 - [[robotics-embodied-ai/research-notes/robot-physics-engines-sim2real-2026-10-26|机器人物理引擎与 Sim2Real]]

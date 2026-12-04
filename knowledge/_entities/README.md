@@ -2,7 +2,7 @@
 title: Entities Layer
 type: index
 date_created: 2026-05-29
-last_updated: 2026-09-02
+last_updated: 2026-12-04
 tags:
   - wiki
   - entities
@@ -29,6 +29,10 @@ tags:
 ## AI 搜索与规划实体
 
 - [[MonteCarloTreeSearch|Monte Carlo Tree Search（MCTS）]] — 用采样、树统计和探索—利用平衡搜索大规模序列决策空间，并可用于 Agent 工作流优化。
+
+## 机器人仿真技术术语
+
+- [[robotics-embodied-ai/robot-simulation-glossary|机器人仿真术语索引]] — 由具身纪元文章正文、图注和图中文字整理。可按技术主题查找 211 个 Entity 的解释和原文出处。
 
 ## UMI 技术术语实体
 
