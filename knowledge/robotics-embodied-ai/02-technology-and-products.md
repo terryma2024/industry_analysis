@@ -12,6 +12,10 @@ aliases:
 
 # 机器人（具身智能） - 技术与产品
 
+## 仿真评测、策略开发与后训练（2026-12-04）
+
+- [[news/2026-12-03-robot-simulation-revival|仿真在机器人学习中的三种用途]]：评测侧验证成功判定，策略开发侧校准任务相关物理，RL 后训练侧比较交互吞吐量与真机收益。Cléo 与 Real2Worlds2Real 的原始证据见 [[_sources/wechat-robot-simulation-revival|来源卡]]。
+
 ## Atlas 资产生产与机器人仿真（2026-11-12）
 
 - [[robotics-embodied-ai/research-notes/atlas-3d-reconstruction-robot-simulation-deployment-2026-11-12|落地方案]]：公开文档已描述SPZ、GLB及碰撞盒，关节/物性仍须补建；云端生成、导出资产和专有R2S2R分别评估。

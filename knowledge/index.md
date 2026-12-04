@@ -2,7 +2,7 @@
 title: Knowledge Index
 type: index
 date_created: 2026-05-29
-last_updated: 2026-12-01
+last_updated: 2026-12-04
 tags:
   - wiki
   - index
@@ -14,6 +14,12 @@ tags:
 本页是 LLM 维护本仓库知识库时优先读取的全局目录。`knowledge/README.md` 面向人类导航；本页面向 ingest/query/lint 工作流，所有重要页面都应在这里登记，并附一句话说明。
 
 ## Sources
+
+- [[_sources/wechat-robot-simulation-revival|机器人仿真为何再次受到关注｜微信文章来源卡]] — 归档微信正文，核查 Cléo、Real2Worlds2Real 与 Vedder 的后训练主张。
+
+- [[_sources/wechat-embodied-harness-robot-manipulation|Embodied-Harness 微信文章来源卡]] — 对照固定版本论文与项目页，核查四轮仿真改进、长程操作消融和 Piper 真机样本。
+
+- [[_sources/wechat-2026-robotics-best-paper-roundup|2026 机器人顶会论文盘点来源卡]] — 微信原文、RSS/ICRA 奖项对照与 12 项工作的核查状态。
 
 - [[_sources/atlas-reconstruction-simulation-source-set-2026-11-12|Atlas 重建与仿真落地来源集]] — 25项官方资料＋schema/health有限核查；保留draft字段、视频输入和积分口径冲突。
 
@@ -300,6 +306,8 @@ tags:
 
 ## Syntheses
 
+- [[robotics-embodied-ai/research-notes/muninn-diffusion-trajectory-caching-2026-12-02|Muninn 如何给机器人扩散策略提速]] — 逐步复用去噪输出、离线保形标定、轨迹偏差预算和真机延迟口径。
+
 - [[robotics-embodied-ai/research-notes/atlas-3d-reconstruction-robot-simulation-deployment-2026-11-12|Atlas 3D重建与机器人仿真落地方案]] — R05/R04/R07；RGBD→SPZ→GLB/碰撞盒、三路线、门/抽屉验收与成本；未运行付费任务。
 
 
@@ -511,6 +519,9 @@ tags:
 
 ## News
 
+- [[news/2026-12-03-robot-simulation-revival|机器人仿真为何再次受到关注]] — 从任务评测、策略开发到 RL 后训练，梳理物理标定、反馈与真机验证要求。
+- [[news/2026-11-25-embodied-harness-robot-manipulation|Embodied-Harness：用失败轨迹改进机器人操作]] — 冻结模型参数，逐轮修订操作指南；仿真提升 23.2 个百分点，三项真机任务共成功 29 次／30 次。
+- [[news/2026-11-23-robotics-best-paper-roundup|2026 机器人顶会论文盘点]] — 从训练、数据与控制到长程任务和故障恢复，区分论文实验与现场运行口径。
 - [[news/2026-11-23-gaonenliang-vol-244-ai-bubble|《高能量》Vol.244：AI 泡沫、美元流动性与算力杠杆]] — 以全期 Seed 转写梳理李翔、李丰反复讨论的真实需求、金融杠杆和历史类比。
 
 - [[news/2026-11-12-corl-atlas-feifei-li-lisa-su|CoRL 李飞飞 × 苏姿丰：Atlas、算力与机器人]] — 八个要点、系统协同与研究者成长；保留演示、物理仿真和商业验证边界。

@@ -2,7 +2,7 @@
 title: 机器人（具身智能） - 研究入口
 type: industry
 date_created: 2026-05-29
-last_updated: 2026-11-12
+last_updated: 2026-12-04
 status: active
 tags:
   - industry/robotics-embodied-ai
@@ -13,6 +13,22 @@ sources:
 ---
 
 # 机器人（具身智能） - 研究入口
+
+## 2026-12-04 机器人仿真与模型后训练
+
+- [[news/2026-12-03-robot-simulation-revival|仿真评测、策略开发与 RL 后训练]]，附 [[_sources/wechat-robot-simulation-revival|微信原文与三项案例核查]]。
+
+## 2026-12-02 Muninn 扩散策略提速
+
+- [[research-notes/muninn-diffusion-trajectory-caching-2026-12-02|去噪缓存、轨迹偏差预算与 SO-ARM100 真机结果]]。
+
+## 2026-12-01 Embodied-Harness 机器人操作
+
+- [[news/2026-11-25-embodied-harness-robot-manipulation|Actor 执行、Reflector 复盘与操作指南迭代]]，附 [[_sources/wechat-embodied-harness-robot-manipulation|仿真和 Piper 真机结果核查]]。
+
+## 2026-12-01 机器人顶会论文盘点
+
+- [[news/2026-11-23-robotics-best-paper-roundup|五条技术路径与现场验收问题]]，附 [[_sources/wechat-2026-robotics-best-paper-roundup|12 项工作与奖项核查表]]。
 
 ## 2026-11-12 Atlas 重建与仿真落地
 

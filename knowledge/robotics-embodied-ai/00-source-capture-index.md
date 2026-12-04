@@ -1,7 +1,7 @@
 ---
 title: 机器人（具身智能） - 来源抽取索引
 date: 2026-06-08
-last_updated: 2026-11-12
+last_updated: 2026-12-04
 tags:
   - industry/robotics-embodied-ai
   - sources
@@ -13,6 +13,22 @@ aliases:
 ---
 
 # 机器人（具身智能） - 来源抽取索引
+
+## 2026-12-04 仿真与机器人模型后训练
+
+- [[_sources/wechat-robot-simulation-revival|微信正文、Cléo 项目页、Real2Worlds2Real v1 与 Vedder 原文]]（SRC-robotics-811–814）。微信发布日期按原页时间字段核对。Vedder 文章去除嵌入推文后完成正文提取。
+
+## 2026-12-02 Muninn 去噪缓存
+
+- [`SRC-robotics-810`](../../raw/robotics-embodied-ai/documents/SRC-robotics-810-muninn-your-trajectory-diffusion-model-but-faster.md) 保存 arXiv v1 的 Defuddle 提取稿。部分复杂表格未完整提取，[[research-notes/muninn-diffusion-trajectory-caching-2026-12-02|中文技术博客]]对照 arXiv 原页和 RSS 2026 正式版核查公式与数据。
+
+## 2026-12-01 Embodied-Harness
+
+- [[_sources/wechat-embodied-harness-robot-manipulation|微信正文、论文 v2 与作者项目页]]覆盖 SRC-robotics-807–809，三项 Defuddle 均成功。另保存微信发布时间字段，微信与同题网页各自的日期见来源卡。
+
+## 2026-12-01 机器人顶会论文盘点
+
+- [[_sources/wechat-2026-robotics-best-paper-roundup|微信原文与 RSS、ICRA 资料核查]]覆盖 SRC-robotics-803–806。803、804、806 抽取成功。805 自动下载返回 HTTP 403，已依据在线官方名单手工归档相关条目。
 
 ## 2026-11-12 Atlas v2 文档与落地核查
 

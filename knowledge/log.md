@@ -2,7 +2,7 @@
 title: Wiki Log
 type: log
 date_created: 2026-05-29
-last_updated: 2026-09-19
+last_updated: 2026-12-04
 tags:
   - wiki
   - log
@@ -1226,3 +1226,26 @@ tags:
   - **变更**：保留原始音频和带时间戳的 Seed ASR 2.0 全文，新增 [[news/2026-11-23-gaonenliang-vol-244-ai-bubble|节目观点摘要]]，更新新闻、全局与 AI 行业入口。
   - **结论**：两人反复讨论美元流动性、终端需求与算力融资；2000 年的类比侧重扩产，2007–2008 年的类比侧重信用传导。
   - **限制**：说话人和文本使用自动识别，部分位置待听校；节目中的财务估算与市场情景保留为主持人观点。
+
+- **ingest | Lumina具身智能 2026 机器人顶会论文盘点**
+  - **变更**：保存微信正文，登记 SRC-robotics-803–806，编译 [[news/2026-11-23-robotics-best-paper-roundup|摘要]]和 [[_sources/wechat-2026-robotics-best-paper-roundup|来源卡]]，更新新闻、全局、机器人和来源索引。
+  - **核查**：RSS 官方名单确认三项奖；IEEE RAS 的 2026 最佳会议论文栏同时列出 OmniRetarget 与 SymSkill。SuperMimic 的训练动作覆盖与真机演示分别记录。
+  - **限制**：奖项已按会议或作者来源核对，部分论文实验细节待逐项验证。微信发布日期由原页时间字段核对，805 自动下载返回 HTTP 403，已手工保存官方名单中的相关条目。
+
+- **ingest | 青稞Robotics 的 Embodied-Harness 机器人操作文章**
+  - **变更**：归档微信正文、arXiv v2 和作者项目页（SRC-robotics-807–809），新增 [[news/2026-11-25-embodied-harness-robot-manipulation|摘要]]及 [[_sources/wechat-embodied-harness-robot-manipulation|来源卡]]，更新新闻、全局与机器人来源索引。
+  - **核查**：四轮修订后 RoboTwin 2.0 C2R 仿真成功率由 59.2% 升至 82.4%；Piper 真机三项任务共成功 29 次／30 次。微信原页发布于 2026-11-25 10:05，同题网页标注 2026-11-23。
+  - **限制**：配图保留外链。实验结果为作者报告，跨任务／机械臂迁移与运行成本待验证。
+
+## [2026-12-02]
+
+- **research | Muninn 扩散轨迹缓存论文解读**
+  - **变更**：新增 [[robotics-embodied-ai/research-notes/muninn-diffusion-trajectory-caching-2026-12-02|中文技术博客]]和 SRC-robotics-810 论文存档，更新索引及微信来源卡回链。
+  - **结论与限制**：预算控制的是对完整计算轨迹的偏差。核对 AntMaze 和 SO-ARM100 作者报告数据，标出式 (1) 误差口径的待核查点，本次未复现实验。
+
+## [2026-12-04]
+
+- **ingest | 具身纪元机器人仿真文章入库**
+  - **变更**：归档微信正文、Cléo 项目页、Real2Worlds2Real v1 和 Vedder 文章（SRC-robotics-811–814），新增 [[news/2026-12-03-robot-simulation-revival|新闻速记]]与 [[_sources/wechat-robot-simulation-revival|来源卡]]。更新全局、新闻、具身智能、技术和来源入口。
+  - **核查**：原页发布于北京时间 2026-12-03 19:56。Cléo 的真机演示和柔体局限、Real2Worlds2Real 的真机示范及对照设置均有作者资料可追溯。Vedder 的后训练方案属于研究主张。
+  - **限制**：微信配图保留外链，文章引用的其他性能数字未逐项核查，公开实验未独立复现。

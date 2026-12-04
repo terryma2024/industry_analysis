@@ -1,0 +1,19 @@
+{
+  "source_id": "SRC-robotics-807",
+  "canonical_url": "https://mp.weixin.qq.com/s/B7Vnk7Kt8OArNwY0gHzwwQ",
+  "requested_url": "https://mp.weixin.qq.com/s/B7Vnk7Kt8OArNwY0gHzwwQ?scene=1&click_id=563343792",
+  "title": "把 RSI 引入机器人操作！浙大提出 Embodied-Harness：四轮改进让成功率从 59.2% 升至 82.4%",
+  "publisher": "青稞Robotics",
+  "wechat_author_field": "",
+  "wechat_page_fields": {
+    "oriCreateTime": "1795572300",
+    "createTime": "2026-11-25 10:05"
+  },
+  "wechat_published_at_asia_shanghai": "2026-11-25T10:05:00+08:00",
+  "same_title_publisher_site": {
+    "url": "https://qingkeai.online/blog/Embodied-Harness",
+    "displayed_date": "2026-11-23"
+  },
+  "method": "Defuddle CLI for Markdown, Defuddle HTTP fetch for WeChat publication fields",
+  "captured_at": "2026-12-01T07:17:54+00:00"
+}

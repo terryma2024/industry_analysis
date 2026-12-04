@@ -7,10 +7,12 @@ tags:
   - obsidian/moc
 aliases:
   - 具身智能研究中间笔记
-last_updated: 2026-11-12
+last_updated: 2026-12-02
 ---
 
 # 机器人（具身智能） - 研究中间笔记
+
+- [[muninn-diffusion-trajectory-caching-2026-12-02|Muninn 如何给机器人扩散策略提速]]：探针、保形标定、采样器敏感度与整条轨迹的偏差预算。
 
 - [[atlas-3d-reconstruction-robot-simulation-deployment-2026-11-12|Atlas重建与机器人仿真落地]]：R05/R04/R07；API合同、schema冲突、三路线、26来源及当前房间PoC验收，未做付费生成或仿真。
 
